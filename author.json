@@ -1,0 +1,128 @@
+{
+  "name": "Sahil Kumar",
+  "contact": {
+    "phone": "+92 3496846904",
+    "email": "sagramanisahil@gmail.com",
+    "address": "H-No: A-4 St. 3 Kashmir Colony near Defence Mall Main Korangi Rd. Karachi",
+    "github": "https://github.com/sagramanisahil",
+    "leetcode": "https://leetcode.com/u/sahil_sagramani"
+  },
+  "profile": "Aspiring Data Analyst with strong analytical and problem-solving skills. Proficient in Python, SQL, and data visualization tools like NumPy and Matplotlib. Completed real-world projects to extract insights from data. Solved 270+ LeetCode problems, improving logic and data structures skills. Eager to apply data analysis techniques to solve business problems and improve decision-making.",
+  "experience": [
+    {
+      "title": "Data Analyst",
+      "company": "Fiverr",
+      "duration": "Aug 2024 \u2013 Present",
+      "location": "Remote",
+      "details": [
+        "Completed 20+ freelance projects involving end-to-end data solutions: writing Python scripts, SQL queries, and statistical analysis (mean, variance, correlation).",
+        "Created impactful visual reports and dashboards; solved complex problems in probability, calculus, linear algebra, and hypothesis testing to support client decisions."
+      ]
+    },
+    {
+      "title": "Active Member",
+      "company": "Computer Science Society, Sukkur IBA University",
+      "duration": "Nov 2024 \u2013 Present",
+      "location": "Sukkur, Pakistan",
+      "details": [
+        "Organized and participated in hackathons, tech seminars, and coding competitions."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Analyzing International Debts Statistics",
+      "tech": "SQL",
+      "details": [
+        "Performed in-depth analysis of international debt datasets using SQL queries.",
+        "Extracted meaningful patterns and presented findings for better financial insights."
+      ]
+    },
+    {
+      "name": "Analyzing Students\u2019 Mental Health",
+      "tech": "SQL",
+      "details": [
+        "Identified mental health issues among students by analyzing large datasets using SQL.",
+        "Derived key factors affecting student mental health and recommended improvements."
+      ]
+    },
+    {
+      "name": "Excel Projects",
+      "tech": "Excel, Python (Pandas)",
+      "details": [
+        "Created interactive dashboards using Excel charts, slicers, pivot tables, and Pandas."
+      ]
+    },
+    {
+      "name": "ATM Management System",
+      "tech": "Java, JDBC, Java Swing",
+      "details": []
+    },
+    {
+      "name": "PhoneBook Management System",
+      "tech": "Java, File Handling",
+      "details": []
+    },
+    {
+      "name": "Power Booster App",
+      "tech": "Java, Swing, Sockets",
+      "details": []
+    }
+  ],
+  "achievements": [
+    "Sindh Talent Hunt Program (2023): Awarded Merit Scholarship by Govt. of Sindh.",
+    "Hackathon Winner (2025): 1st place at Sukkur IBA University Hackathon.",
+    "Solved 270+ LeetCode Problems in DS & Algorithms, Python, Java, SQL."
+  ],
+  "skills": {
+    "languages": [
+      "Python",
+      "SQL",
+      "C++",
+      "Java",
+      "NumPy",
+      "Pandas",
+      "Matplotlib",
+      "Seaborn"
+    ],
+    "data_analysis": [
+      "Data Cleaning",
+      "Visualization",
+      "Manipulation",
+      "SQL Queries",
+      "Problem Solving",
+      "Data Driven"
+    ],
+    "tools": [
+      "Jupyter Notebook",
+      "Excel",
+      "IntelliJ",
+      "Visual Studio",
+      "Power BI",
+      "Tableau"
+    ],
+    "other": [
+      "WordPress",
+      "SEO (On/Off Page, Technical)"
+    ]
+  },
+  "education": {
+    "institution": "Sukkur IBA University",
+    "degree": "Bachelor of Science in Computer Science",
+    "duration": "Aug 2023 \u2013 Aug 2027",
+    "cgpa": "3.31",
+    "location": "Sukkur, Pakistan"
+  },
+  "certifications": [
+    "WordPress",
+    "Freelancing",
+    "SQL Fundamentals",
+    "Data Analyst in SQL",
+    "Python Data Fundamentals",
+    "Volunteer Service",
+    "Associate Data Analyst",
+    "Community Service",
+    "Events",
+    "Python Programming Fundamentals"
+  ]
+}
